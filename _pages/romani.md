@@ -20,7 +20,7 @@ I work primarily on Romani varieties of Eastern Europe: in Russia, Lithuania, Uk
 
 ### Soviet Romani of the 1920s–1930s
 
-One of my first Romani projects, which I began as a PhD student in Moscow, was a corpus of texts published in Romani in the Soviet Union in the 1920s and 1930s. The original version of the corpus is still available on [web-corpora.net](http://web-corpora.net/RomaniCorpus). Its morphological annotation was done automatically with [uniparser-soviet-romani](https://github.com/burushona/uniparser-soviet-romani), a parser available on my GitHub.
+One of my first Romani projects, which I began as a PhD student in Moscow, was a corpus of texts published in Romani in the Soviet Union in the 1920s and 1930s. The original version of the corpus is still available on [web-corpora.net](http://web-corpora.net/RomaniCorpus). An updated version of this corpus is available at [Corpus of Soviet Romani](https://burushona.github.io/soviet-romani-corpus/). Its morphological annotation was done automatically with [uniparser-soviet-romani](https://github.com/burushona/uniparser-soviet-romani), a parser available on my GitHub.
 
 Data from this corpus have been used, for example, in [my paper on the development of the infinitive in Russian Romani](https://brill.com/view/journals/jlc/17/4/article-p703_4.xml).
 
